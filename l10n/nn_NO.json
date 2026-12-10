@@ -1,4 +1,6 @@
 { "translations": {
-    "Authentication code" : "Autentifikasjons kode"
+    "User ID" : "Brukar-ID",
+    "Authentication code" : "Autentifikasjons kode",
+    "Submit" : "Send inn"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

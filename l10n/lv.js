@@ -1,6 +1,7 @@
 OC.L10N.register(
     "twofactor_admin",
     {
+    "User ID" : "Lietotāja ID",
     "Authentication code" : "Autentificēšanās kods",
     "Submit" : "Iesniegt"
 },
