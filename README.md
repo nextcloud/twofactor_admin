@@ -15,6 +15,14 @@ enabled 2FA provider.
 
 For more details, see the [admin documentation] and [user documentation].
 
+## Audit log
+
+With the `admin_audit` app enabled, the following actions are written to the audit log:
+
+| Operation | Logged when |
+| --- | --- |
+| `twofactor_admin.code.generated` | A one-time code was generated for a user, in the admin settings or with `occ twofactorauth:admin:generate-code`. The code itself is not logged. |
+
 ## Maintainers
 
 * [Altahrim](https://github.com/Altahrim)
