@@ -9,6 +9,7 @@ declare(strict_types=1);
 
 namespace OCA\TwoFactorAdmin\Service;
 
+use OCA\TwoFactorAdmin\AuditLog\Operation;
 use OCA\TwoFactorAdmin\Db\Code;
 use OCA\TwoFactorAdmin\Db\CodeMapper;
 use OCA\TwoFactorAdmin\Event\StateChanged;
@@ -55,6 +56,9 @@ class CodeStorage {
 		$this->codeMapper->insert($dbCode);
 
 		$this->eventDispatcher->dispatch(StateChanged::class, new StateChanged($user, true));
+		$this->eventDispatcher->dispatchTyped(Operation::CodeGenerated->event('Two-factor admin one-time code was generated for user %s', [
+			'userId' => $user->getUID(),
+		]));
 
 		return $code;
 	}
