@@ -1,3 +1,24 @@
+# [4.14.0](https://github.com/nextcloud/twofactor_admin/compare/v4.13.0...v4.14.0) (2026-12-15)
+
+
+### Bug Fixes
+
+* **l10n:** Update translations from Transifex ([d1ac865](https://github.com/nextcloud/twofactor_admin/commit/d1ac8654086b19130c540913c9765c82ba63ff57))
+* **l10n:** Update translations from Transifex ([2c26866](https://github.com/nextcloud/twofactor_admin/commit/2c2686604d9abe2309589251d3be6fe219f791d3))
+* **l10n:** Update translations from Transifex ([87606d7](https://github.com/nextcloud/twofactor_admin/commit/87606d7bdf0cfb71328cced88c134843dc35e409))
+* **l10n:** Update translations from Transifex ([9a9bb1b](https://github.com/nextcloud/twofactor_admin/commit/9a9bb1b9166550870a1e5b2831fc7c1d326b691d))
+* **l10n:** Update translations from Transifex ([bcd9fc2](https://github.com/nextcloud/twofactor_admin/commit/bcd9fc2708b748de008f947a34d3b7a03df84518))
+* **l10n:** Update translations from Transifex ([adf297b](https://github.com/nextcloud/twofactor_admin/commit/adf297b4a00c9a57c7098d47df2157f33330d1a8))
+* **l10n:** Update translations from Transifex ([20b06e3](https://github.com/nextcloud/twofactor_admin/commit/20b06e3c8cae772a04f28dd9c05b797e0ff267ea))
+* **l10n:** Update translations from Transifex ([39b831e](https://github.com/nextcloud/twofactor_admin/commit/39b831eb668848908c65ed5260cc8ed7073bc055))
+
+
+### Features
+
+* **audit:** log generated admin one-time codes ([5284ad1](https://github.com/nextcloud/twofactor_admin/commit/5284ad124ad280b40539db1d7e0d659f82c0d36f))
+
+
+
 # [4.13.0](https://github.com/nextcloud/twofactor_admin/compare/v4.12.0...v4.13.0) (2026-10-12)
 
 
