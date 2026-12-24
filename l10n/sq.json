@@ -1,4 +1,5 @@
 { "translations": {
+    "User ID" : "ID e përdoruesit",
     "Authentication code" : "Kodi i verifikimit",
     "Submit" : "Dërgo"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"

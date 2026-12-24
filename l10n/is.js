@@ -1,6 +1,7 @@
 OC.L10N.register(
     "twofactor_admin",
     {
+    "User ID" : "Notandaauðkenni",
     "Authentication code" : "Auðkenningarkóði",
     "Submit" : "Senda inn"
 },
