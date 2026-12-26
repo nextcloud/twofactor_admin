@@ -1,6 +1,8 @@
 OC.L10N.register(
     "twofactor_admin",
     {
-    "Authentication code" : "Codice de authentication"
+    "User ID" : "ID de usator",
+    "Authentication code" : "Codice de authentication",
+    "Submit" : "Submitte"
 },
 "nplurals=2; plural=(n != 1);");
